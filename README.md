@@ -16,13 +16,12 @@ The repository contains two independent modules used in the study:
 
 ### Python: droplet image analysis (`python/droplet-image-analysis/`)
 
-- `enhance.py` — automatic brightness/contrast optimisation with histogram clipping (helper module)
 - `find_circles_and_brightness.py` — single-image analysis: Hough circle detection of droplets and measurement of the mean grey value inside each droplet
 - `auto_process_circles_and_brightness.py` — batch version for all images in a folder; writes one CSV, one brightness histogram and one overlay image per input image
 
 ### MATLAB: PMT droplet trace analysis (`matlab/pmt-trace-analysis/`)
 
-- `PMT_code_Jeffery.m`, `PMT_code_Eunhee.m` — analysis of dual-channel PMT
+- `PMT_code_Jeffery.m` — analysis of dual-channel PMT
   traces recorded during droplet sorting. The two scripts are variants with
   different acquisition settings (PMT voltage thresholds and droplet width
   gates) matching the two instrument configurations used in the study
