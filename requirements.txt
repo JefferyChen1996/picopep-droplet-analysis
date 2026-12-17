@@ -1,0 +1,8 @@
+# Python packages for the droplet image analysis scripts
+# (python/droplet-image-analysis). Versions match those reported in the
+# Methods section of the accompanying manuscript where applicable.
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+opencv-python==4.6.0.66
+scikit-image==0.19.3

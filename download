@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.idea/
+.vscode/
+
+# Analysis inputs and outputs (do not publish raw/experimental data here)
+input_files/
+output_files/
+
+# MATLAB
+*.asv
+*.m~
+*.mat
+
+# OS
+.DS_Store
+Thumbs.db
